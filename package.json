@@ -1,0 +1,16 @@
+{
+  "name": "request-app",
+  "version": "1.0.0",
+  "description": "Express app: /login and /id/:N (proxy login field from nd.kodaktor.ru)",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
